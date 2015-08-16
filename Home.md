@@ -4,10 +4,15 @@ Welcome to the Kraftur-Battlefields wiki!
 
 * Code
   * Make Portraits and Health Bars render on the correct side
-  * Formations Countdown
+  * Units have stats
+  * Formations
+    * Countdown
+    * Attack
+    * Damage
   * Blocks
     * Change Formations as oddly shaped blocks (or containers?) instead of only individual blocks
     * Treat Walls similarly, but kind of like "sand" so it groups and collapses correctly
+* Website
   * Game
     * Game Setup Screen
       * Game Name
@@ -23,7 +28,6 @@ Welcome to the Kraftur-Battlefields wiki!
       * Win / Loss / Played Record
       * Custom Portrait
       * inventory management
-* Website
   * Layout
     * Collapsible / Expandable menu drawer at top
       * Username
