@@ -23,5 +23,26 @@ Welcome to the Kraftur-Battlefields wiki!
       * Win / Loss / Played Record
       * Custom Portrait
       * inventory management
+* Website
+  * Layout
+    * Collapsible / Expandable menu drawer at top
+      * Username
+      * Currency
+      * Time Remaining until you can play your next game
+  * Logo / Banner / ???
+    * Nordic Runes: "Kraftur" = power; remember?
+  * Features
+    * User / Player Profile
+      * Options
+      * Records
+    * Units
+      * Progression
+      * Abilities
+      * In Reserve or in field
+    * Store
+      * Buy Currency
+      * Marketplace / Pawn shop
+        * Pawn units / cards / etc for currency
 * Assets
   * Single-frames for three unit types
+  * Background for theme
